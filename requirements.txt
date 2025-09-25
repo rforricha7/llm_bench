@@ -6,5 +6,6 @@ scikit-learn
 matplotlib
 tqdm
 psutil
+types-psutil
 ollama
 requests
