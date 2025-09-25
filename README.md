@@ -15,7 +15,7 @@ A benchmarking tool to run and evaluate small LLMs locally using [Ollama](https:
 
 3. **Install dependencies**
    ```bash
-   pip install requests
+   pip install -r requirements.txt
    ```
 
 4. **Install Ollama**
@@ -30,9 +30,9 @@ A benchmarking tool to run and evaluate small LLMs locally using [Ollama](https:
    ollama serve
    ```
 
-6. **Pull desired models**
+6. **Pull and run desired models**
    ```bash
-   ollama pull llama2
+   ollama run llama2
    ```
    Replace `llama2` with any model you want to benchmark (see [Ollama Library](https://ollama.com/library)).
 
